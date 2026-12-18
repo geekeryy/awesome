@@ -67,6 +67,7 @@
 - [RSSHub](https://github.com/DIYgod/RSSHub) :star: 开源RSS仓库
 - [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) :star: 开源自托管软件列表
 - [资料星球 · AI 与编程](https://resources.packscena.com/categories/ai/) 按主题浏览中文 AI 学习与编程资料，详情可先读资料介绍，再查看领取方式。
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源健康与临床参考工具集，含 5 个可安装 `SKILL.md` 技能、免鉴权只读 Remote MCP（`https://healthvietnam.com/mcp`）、16 项 WHO 亚太健康计算器及 15 语言医学指南目录（支持简体中文 `/zh`）
 
 ## 工具篇
 
